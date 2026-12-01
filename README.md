@@ -28,3 +28,5 @@
 - [ ] 제출 글을 환경 세팅 체크리스트 제출 양식에 붙여 넣어 제출했습니다
 - [ ] 오늘 18:00까지 제출했습니다
 - [ ] 오늘 배운 것을 TIL(Today I Learned)로 정리했습니다
+
+2026-12-01: Claude Code로 샘플 저장소를 clone하고 uv sync로 환경을 맞춘 뒤 hello.py 실행(Python 3.12.16)을 확인, remote를 내 저장소로 바꿔 push했다
